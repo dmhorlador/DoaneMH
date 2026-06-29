@@ -1,0 +1,217 @@
+[
+   {
+    "id": 1,
+    "title": "Vital Link Chain",
+    "description": "A web-based student records management system for tracking enrollment, grades, attendance, and academic performance. Includes a parent portal and printable report cards.VitalLinkChain is a blockchain-based medical records management system that enables secure storage, sharing, and access control of patient health records. It allows patients to manage and protect their medical data while ensuring privacy and transparency.",
+    "image": "/images/projects/vitallinkchain.png",
+    "technologies": [
+      "Flutter",
+      "Node.js",
+      "Blockchain/Ethereum",
+      "MongoDB",
+      "Smart Contracts",
+      "Encryption"
+    ],
+    "category": "blockchain",
+    "github": "https://github.com/dmhorlador/VitalLinkChain.git",
+    "demo": "",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Tourism Management",
+    "description": "A comprehensive hospital information system handling patient records, appointment scheduling, billing, pharmacy inventory, and staff management. Built for a real healthcare facility as a capstone project.",
+    "image": "/images/projects/tourism.png",
+    "technologies": [
+      "PHP",
+      "MySQL",
+      "JavaScript",
+      "Bootstrap",
+      "HTML/CSS"
+    ],
+    "category": "fullstack",
+    "github": "https://github.com/dmhorlador/san-enrique.git",
+    "demo": "",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Billing System",
+    "description": "A cross-platform mobile and web chat application with real-time messaging, group rooms, file sharing, push notifications, and online presence indicators.",
+    "image": "/images/projects/Billing.png",
+    "technologies": [
+      "PHP",
+      "HTML/CSS",
+      "JavaScript",
+      "AJAX",
+      "MySQL"
+    ],
+    "category": "fullstack",
+    "github": "https://github.com/dmhorlador/billing_system_php.git",
+    "demo": "",
+    "featured": false
+  },
+  {
+    "id": 4,
+    "title": "Inventory System",
+    "description": "A complete online shopping platform with product catalog, shopping cart, user authentication, Stripe payment integration, and a full admin dashboard for managing orders, inventory, and customers.",
+    "image": "/images/projects/inventory.png",
+    "technologies": [
+      "PHP",
+      "HTML/CSS",
+      "JavaScript",
+      "AJAX",
+      "MySQL"
+    ],
+    "category": "fullstack",
+    "github": "https://github.com/dmhorlador/cdrrmo_inventory_passi.git",
+    "demo": "",
+    "featured": true
+  },
+  {
+    "id": 5,
+    "title": "ATM Machine",
+    "description": "An ATM Machine System is a Java application that simulates basic banking transactions such as withdrawals, deposits, and balance inquiries.",
+    "image": "/images/projects/atmmachine.png",
+    "technologies": [
+      "Java"
+    ],
+    "category": "command",
+    "github": "https://github.com/dmhorlador/JavaWockeez-BSIT-2B.git",
+    "demo": "",
+    "featured": false
+  },
+  {
+    "id": 6,
+    "title": "GoMart Shopping Website",
+    "description": "GoMart is an online shopping website developed using PHP, HTML, and CSS, integrated with free APIs to display and manage products for users.",
+    "image": "/images/projects/gomart.png",
+    "technologies": [
+      "PHP",
+      "MySQL",
+      "HTML/CSS",
+      "API"
+    ],
+    "category": "fullstack",
+    "github": "https://github.com/dmhorlador/GoMart.git",
+    "demo": "",
+    "featured": false
+  },
+  {
+    "id": 7,
+    "title": "Online Voting System",
+    "description": "Secure election platform with voter authentication, ballot casting, and result display.",
+    "image": "/images/projects/votingsystem.png",
+    "technologies": [
+      "Python",
+      "PostgreSQL",
+      "Django",
+      "JWT Auth"
+    ],
+    "category": "fullstack",
+    "github": "https://github.com/dmhorlador/voting_system.git",
+    "demo": "",
+    "featured": false
+  },
+  {
+    "id": 8,
+    "title": "Face Attendace System",
+    "description": "Mark attendance using facial recognition with real-time detection and reports.",
+    "image": "/images/projects/FaceAttendance.png",
+    "technologies": [
+      "Python",
+      "MySQL",
+      "OpenCV",
+      "face_recognition",
+      "Flask"
+    ],
+    "category": "fullstack",
+    "github": "https://github.com/dmhorlador/face_attendance_system.git",
+    "demo": "",
+    "featured": false
+  },
+  {
+    "id": 9,
+    "title": "Student Attendance via QR",
+    "description": "Generate QR codes per session, students scan to mark attendance, and absent alerts are sent.",
+    "image": "/images/projects/QRattendance.png",
+    "technologies": [
+      "Python",
+      "MySQL",
+      "Flask",
+      "qrcode lib",
+      "Bootstrap"
+    ],
+    "category": "fullstack",
+    "github": "https://github.com/dmhorlador/Student_Attendance.git",
+    "demo": "",
+    "featured": false
+  },
+  {
+    "id": 10,
+    "title": "Sari-Sari Store POS with Utang Tracker",
+    "description": "Perfect for small Filipino stores. Scan items to add to cart, compute total. Record credit (utang) per customer. View each customer's outstanding balance.",
+    "image": "/images/projects/posmobile.png",
+    "technologies": [
+      "Dart",
+      "SQLite",
+      "Flutter",
+      "mobile_scanner",
+      "provider"
+    ],
+    "category": "mobile",
+    "github": "https://github.com/dmhorlador/sari_sari_pos.git",
+    "demo": "",
+    "featured": false
+  },
+  {
+    "id": 11,
+    "title": "JuneIII",
+    "description": "June3rd is a web-based ordering platform that connects shops with manufacturers, allowing clients to conveniently order goods, food products, and beverages directly from manufacturers.",
+    "image": "/images/projects/June3rd.png",
+    "technologies": [
+      "HTML/CSS",
+      "PHP",
+      "MySQL",
+      "JavaScript"
+    ],
+    "category": "fullstack",
+    "github": "https://github.com/dmhorlador/JuneIII.git",
+    "demo": "",
+    "featured": false
+  },
+  {
+    "id": 12,
+    "title": "Plant Disease Detection",
+    "description": "Upload leaf photos to detect diseases using image classification with treatment recommendations.",
+    "image": "/images/projects/plantdisease.png",
+    "technologies": [
+      "Python",
+      "SQLite",
+      "TensorFlow",
+      "Flask",
+      "OpenCV"
+    ],
+    "category": "fullstack",
+    "github": "https://github.com/dmhorlador/plant_disease.git",
+    "demo": "",
+    "featured": false
+  },
+  {
+    "id": 13,
+    "title": "Hospital Appointment System",
+    "description": "Book and manage doctor appointments with patient records and notifications.",
+    "image": "/images/projects/hospitalAppointment.png",
+    "technologies": [
+      "PHP",
+      "HTML/CSS",
+      "MySQL",
+      "Laravel",
+      "Tailwind"
+    ],
+    "category": "fullstack",
+    "github": "https://github.com/dmhorlador/hospital_appointment_system.git",
+    "demo": "",
+    "featured": true
+  }
+]

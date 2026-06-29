@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Mikrotik Certified Network Associate",
+    "issuer": "Mikrotikls SIA",
+    "date": "2024",
+    "image": "/images/certs/MTCNA.png",
+    "credential": "https://freecodecamp.org/certification/yourusername/responsive-web-design",
+    "color": "#5454f8",
+    "verified": true
+  },
+  {
+    "id": 2,
+    "title": "Mikrotik Certified Routing Engineer",
+    "issuer": "Mikrotikls SIA",
+    "date": "2024",
+    "image": "/images/certs/MTCRE.png",
+    "credential": "https://freecodecamp.org/certification/yourusername/javascript-algorithms-and-data-structures",
+    "color": "#5457f8"
+  },
+  {
+    "id": 3,
+    "title": "Mikrotik Certified User Management Engineer",
+    "issuer": "Mikrotikls SIA",
+    "date": "2024",
+    "image": "/images/certs/MTCUME.png",
+    "credential": "https://freecodecamp.org/certification/yourusername/front-end-development-libraries",
+    "color": "#61dafb"
+  },
+  {
+    "id": 4,
+    "title": "Cybersecurity Essentials",
+    "issuer": "Cisco Networking Academy",
+    "date": "2025",
+    "image": "/certs/Cybersecurity.pdf",
+    "credential": "https://coursera.org/verify/your-credential-id",
+    "color": "#4285f4"
+  },
+  {
+    "id": 5,
+    "title": "Introduction to Cybersecurity",
+    "issuer": "Cisco Networking Academy",
+    "date": "2025",
+    "image": "/certs/Introduction to cybersecurity.pdf",
+    "credential": "https://coursera.org/verify/your-credential-id",
+    "color": "#1f70c1"
+  },
+  {
+    "id": 6,
+    "title": "CCNAv7: Introduction to Networks",
+    "issuer": "Cisco Networking Academy",
+    "date": "2025",
+    "image": "/certs/Intorduction to networking.pdf",
+    "credential": "https://udemy.com/certificate/your-certificate-id",
+    "color": "#54c5f8"
+  },
+  {
+    "id":7,
+    "title":"CCNAv7: Switching, Routing, and Wireless Essentials",
+    "issuer": "Cisco Networking Academy",
+    "date": "2025",
+    "image":"/certs/Switching.pdf",
+    "credential":"",
+    "color": "#5496f8"
+  }
+]

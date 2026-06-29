@@ -1,0 +1,28 @@
+{
+  "frontend": [
+    { "name": "React",       "icon": "SiReact",      "level": 88 },
+    { "name": "Next.js",     "icon": "SiNextdotjs",  "level": 85 },
+    { "name": "Flutter",     "icon": "SiFlutter",    "level": 80 },
+    { "name": "HTML/CSS",    "icon": "SiHtml5",      "level": 92 },
+    { "name": "JavaScript",  "icon": "SiJavascript", "level": 87 },
+    { "name": "TypeScript",  "icon": "SiTypescript", "level": 76 }
+  ],
+  "backend": [
+    { "name": "Node.js",  "icon": "SiNodedotjs", "level": 82 },
+    { "name": "PHP",      "icon": "SiPhp",       "level": 84 },
+    { "name": "MySQL",    "icon": "SiMysql",     "level": 86 },
+    { "name": "MongoDB",  "icon": "SiMongodb",   "level": 72 },
+    { "name": "Firebase", "icon": "SiFirebase",  "level": 78 }
+  ],
+  "tools": [
+    { "name": "Git",    "icon": "SiGit",    "level": 88 },
+    { "name": "Vercel", "icon": "SiVercel", "level": 85 },
+    { "name": "Docker", "icon": "SiDocker", "level": 62 },
+    { "name": "Figma",  "icon": "SiFigma",  "level": 70 }
+  ],
+  "blockchain": [
+    { "name": "Solidity", "icon": "SiSolidity",  "level": 68 },
+    { "name": "Ethereum", "icon": "SiEthereum",  "level": 65 },
+    { "name": "Web3.js",  "icon": "SiWeb3Dotjs", "level": 62 }
+  ]
+}
